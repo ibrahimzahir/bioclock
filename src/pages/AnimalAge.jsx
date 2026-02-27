@@ -51,9 +51,9 @@ const AnimalAge = () => {
             </div>
          </div>
 
-         <AdBanner slotId="1122334455" />
-         
          <AnimalScience />
+
+         <AdBanner slotId="1122334455" />
       </div>
     </>
   );

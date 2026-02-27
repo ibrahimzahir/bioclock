@@ -49,39 +49,39 @@ const Home = () => {
 
         <AgeCalculator />
 
-        <AdBanner slotId="1234567890" />
-
         {/* SEO Text Block (Crucial for AdSense) */}
-        <section className="prose prose-slate max-w-none bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+        <section className="prose prose-slate max-w-none bg-white p-8 rounded-2xl shadow-sm border border-gray-100 mt-8 mb-8">
             <h2>Why Precision Age Calculation Matters</h2>
             <p>
                 Most people answer the question "How old are you?" with a single number. 
                 But your biological journey is continuous. Our <strong>Exact Age Calculator</strong> doesn't just count years; 
-                it tracks the sun's cycles to give you your age in months, weeks, days, and even hours.
+                it tracks the sun's cycles to give you your age in months, weeks, days, and even hours. The exactness of your age allows you to understand your position in time with mathematical clarity.
             </p>
             <h3>Uses for This Calculator</h3>
             <ul>
-                <li><strong>Visa & Legal Forms:</strong> Many official documents require your exact age in "Years + Months".</li>
+                <li><strong>Visa & Legal Forms:</strong> Many official documents require your exact age in "Years + Months" for processing.</li>
                 <li><strong>Developmental Milestones:</strong> Tracking precisely when a child hits 18 months or 1,000 days.</li>
                 <li><strong>Fun & Curiosity:</strong> Finding out which day of the week you were born on (The "Monday's Child" poem).</li>
             </ul>
             
             <h2>Viral Features Explained</h2>
             <p>
-                Beyond standard calculation, we offer unique visual tools:
+                Beyond standard calculation, we offer unique visual tools that contextualize your lifespan in fun and interesting ways:
             </p>
             <ul>
-                <li><strong>Life Receipt 🧾:</strong> A generated image summary of your existence, perfect for sharing on Instagram or TikTok.</li>
-                <li><strong>Planetary Age 🪐:</strong> Did you know a year on Mercury is only 88 days? You are much "older" there.</li>
+                <li><strong>Life Receipt 🧾:</strong> A generated image summary of your existence, perfect for sharing on Instagram or TikTok. It summarizes your biological and chronological achievements.</li>
+                <li><strong>Planetary Age 🪐:</strong> Did you know a year on Mercury is only 88 days? You are much "older" there. We calculate your age across the solar system based on orbital periods.</li>
                 <li><strong>Nostalgia Trip 🕰️:</strong> We connect your birth year to the cultural zeitgeist—the #1 song, movie, and major events of your era.</li>
             </ul>
             
             <h3>Accuracy Guarantee</h3>
             <p>
                 We use the <code>date-fns</code> library, the industry standard for time manipulation in JavaScript, ensuring leap years 
-                and varying month lengths are handled with 100% precision.
+                and varying month lengths are handled with 100% precision. This guarantees that your calculated age is mathematically correct down to the day.
             </p>
         </section>
+
+        <AdBanner slotId="1234567890" />
       </div>
     </>
   );

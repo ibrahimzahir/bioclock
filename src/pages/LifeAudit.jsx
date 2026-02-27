@@ -118,28 +118,33 @@ const LifeAudit = () => {
             </div>
         </div>
 
-        <AdBanner slotId="5555555555" />
-
-        <section className="prose prose-slate max-w-none bg-white p-8 rounded-2xl shadow-sm border border-gray-100 mt-8">
+        <section className="prose prose-slate max-w-none bg-white p-8 rounded-2xl shadow-sm border border-gray-100 mt-8 mb-8">
             <h2>The Science of Time Budgets: 4,000 Weeks</h2>
             <p>
-                The average human lifespan is roughly **4,000 weeks**. It sounds like a lot, but when you subtract the biological necessities, the number shrinks terrifyingly fast.
-                This concept, popularized by <strong>Oliver Burkeman</strong> in his best-selling book <em>Four Thousand Weeks</em>, is the core of our **Life Audit Tool**.
+                The average human lifespan is roughly <strong>4,000 weeks</strong>. It sounds like a lot, but when you subtract the biological necessities, the number shrinks terrifyingly fast.
+                This concept, popularized by <strong>Oliver Burkeman</strong> in his best-selling book <em>Four Thousand Weeks</em>, is the core of our <strong>Life Audit Tool</strong>. Our interactive calculator visually breaks down your lifespan to help you understand where your time actually goes, confronting the reality of human mortality not with fear, but with actionable clarity.
             </p>
-            <h3>Where Does the Time Go?</h3>
+            <h3>Where Does the Time Actually Go?</h3>
+            <p>To understand the pie chart above, it helps to look at the statistical averages of modern human life:</p>
             <ul>
-                <li><strong>Sleep:</strong> We spend ~26 years unconscious.</li>
-                <li><strong>Work:</strong> The average person spends ~90,000 hours (10+ years) at work.</li>
-                <li><strong>Logistics:</strong> Commuting, cleaning, and eating take up another ~8 years.</li>
+                <li><strong>Sleep:</strong> We spend approximately 26 to 28 years unconscious. It's not wasted time—sleep is critical for memory consolidation, physical repair, and the brain's glymphatic clearance system—but it is time you cannot consciously spend.</li>
+                <li><strong>Work:</strong> The average person will spend roughly 90,000 hours (over 10 solid years of 24/7 time) engaged in employment. For many, work consumes the most energetic hours of the day.</li>
+                <li><strong>Logistics:</strong> Driving, commuting, grocery shopping, cooking, cleaning, and basic self-care easily consume another 8 to 10 years of a standard lifespan.</li>
             </ul>
-            <h3>The "Free Time" Illusion</h3>
+            <h3>The "Free Time" Illusion and Time Perception</h3>
             <p>
-                We often say "I'll do it when I retire" or "I'll do it on the weekend." 
-                But as this calculator shows, your **True Free Time**—the hours where you have energy and autonomy—is a scarce resource.
-                If you are 30 years old, you might only have **15 years** of actual, awake freedom left. 
-                Using a tool like this isn't meant to scare you; it's meant to spark **Urgency**. Start that project today.
+                We often operate under the illusion that we have vast reserves of time waiting for us "in the future"—saving our passions for retirement or the weekend. 
+                But as this calculator mathematically demonstrates, your <strong>True Free Time</strong>—the hours where you have both the energy and the autonomy to do what you truly want—is an incredibly scarce resource.
+            </p>
+            <p>
+                Furthermore, psychological research into time perception shows that as we age, time appears to pass more quickly. Routine tasks are compressed in our memory, while novel experiences stretch time out. If you are 30 years old, you might only have <strong>15 years</strong> of actual, awake, discretionary freedom left. 
+            </p>
+            <p>
+                Using a life audit tool isn't meant to induce panic. Rather, in the fields of positive psychology and stoicism (like the concept of <em>Memento Mori</em>), contemplating the limited nature of our time is a proven technique to spark <strong>Urgency and Purpose</strong>. The goal is to motivate you to reclaim your free hours and start the projects, relationships, and adventures that matter to you, today.
             </p>
         </section>
+
+        <AdBanner slotId="5555555555" />
       </div>
     </>
   );

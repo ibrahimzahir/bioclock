@@ -91,16 +91,25 @@ const Milestones = () => {
             </div>
         </div>
 
-        <AdBanner slotId="9876543210" />
-
-         <section className="prose prose-slate max-w-none bg-white p-8 rounded-2xl shadow-sm border border-gray-100 mt-8">
-            <h2>Understanding Life Milestones</h2>
+        <section className="prose prose-slate max-w-none bg-white p-8 rounded-2xl shadow-sm border border-gray-100 mt-8 mb-8">
+            <h2>Understanding Life Milestones Beyond Birthdays</h2>
             <p>
-                Most people only celebrate birthdays, but your life is full of other mathematical milestones. 
-                Reaching <strong>10,000 days</strong> (around 27 years old) is a significant event. 
-                One billion seconds happens shortly after your 31st birthday. Track these unique moments here.
+                In almost every culture, humans measure their lives exclusively by annual solar orbits—what we call birthdays. However, viewing your life strictly through the lens of a single year creates arbitrary blind spots. Your life is mathematically rich, full of alternative tracking metrics that offer fresh perspectives on your existence and aging process. 
+            </p>
+            <h3>The Psychological Impact of Alternate Milestones</h3>
+            <p>
+                Reaching <strong>10,000 days</strong> alive (which happens around 27.3 years of age) is a massive biological and psychological event. It shifts the brain's perspective from "early adulthood" into a more solidified phase of neurological maturity, as the prefrontal cortex finishes development shortly before this milestone.
+            </p>
+            <p>
+                Similarly, celebrating your <strong>One Billionth Second</strong> (which occurs shortly after your 31st birthday) highlights the astounding durability of the human heart, which has to beat roughly every single one of those seconds to keep you alive. Tracking these unique moments breaks the monotony of the annual calendar and introduces a sense of mathematical awe into our everyday lives.
+            </p>
+            <h3>Historical Context: The World You Inherited</h3>
+            <p>
+                A crucial element of our timeline is contextualizing your birth within world history. You were not born in a vacuum; you entered a specific era characterized by technological leaps, cultural shifts, and major geopolitical events. By aligning your personal chronological age with global historical milestones, we aim to provide a "Macro" view of your life. It reminds us that our personal timeline is just one thread woven into a much larger human tapestry.
             </p>
         </section>
+
+        <AdBanner slotId="9876543210" />
       </div>
     </>
   );
