@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet-async';
 import { useState } from 'react';
 import { Heart, Activity, Droplets, Scissors } from 'lucide-react';
-import AdBanner from '../components/AdSense/AdBanner';
+
 import ScienceFacts from '../components/ViralFeatures/ScienceFacts';
 
 const BioStats = () => {
@@ -88,7 +88,7 @@ const BioStats = () => {
                  {/* Educational Content for AdSense Value */}
                 <ScienceFacts />
                  
-                 <AdBanner slotId="8888888888" />
+
             </div>
         </>
     );

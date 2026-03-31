@@ -2,7 +2,7 @@ import { useParams, Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { blogPosts } from '../lib/blog-content';
 import { ArrowLeft, Clock, Calendar } from 'lucide-react';
-import AdBanner from '../components/AdSense/AdBanner';
+
 
 const BlogPost = () => {
     const { id } = useParams();
@@ -79,7 +79,7 @@ const BlogPost = () => {
                 </article>
 
                 <div className="mt-12">
-                     <AdBanner slotId="8888888888" />
+
                 </div>
             </div>
         </>

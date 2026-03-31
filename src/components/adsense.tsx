@@ -6,14 +6,13 @@ import { usePathname } from "next/navigation";
 export function AdSense() {
   const pathname = usePathname();
 
-  // Define paths where AdSense should be blocked
-  // e.g. /admin, /login, /register, etc.
-  const blockedPaths = ["/admin", "/login", "/register", "/auth", "/api"];
+  // Define paths where AdSense SHOULD be allowed to load (content-rich pages)
+  // We only want ads on specific content-heavy article pages (/projects/[slug])
+  // But explicitly exclude index pages like /projects or /
+  const isArticlePage = pathname?.startsWith("/projects/") && pathname !== "/projects";
+  const isAllowed = isArticlePage;
 
-  // Check if the current path starts with any blocked path
-  const isBlocked = blockedPaths.some((path) => pathname?.startsWith(path));
-
-  if (isBlocked) {
+  if (!isAllowed) {
     return null;
   }
 

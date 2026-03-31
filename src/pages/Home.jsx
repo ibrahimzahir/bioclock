@@ -1,5 +1,5 @@
 import AgeCalculator from '../components/AgeCalculator';
-import AdBanner from '../components/AdSense/AdBanner';
+
 import { Helmet } from 'react-helmet-async';
 
 const Home = () => {
@@ -81,7 +81,7 @@ const Home = () => {
             </p>
         </section>
 
-        <AdBanner slotId="1234567890" />
+
       </div>
     </>
   );

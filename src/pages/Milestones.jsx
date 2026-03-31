@@ -2,7 +2,7 @@ import { Helmet } from 'react-helmet-async';
 import { useState } from 'react';
 import { addDays, addSeconds, format, differenceInDays } from 'date-fns';
 import { worldEvents } from '../lib/world-events';
-import AdBanner from '../components/AdSense/AdBanner';
+
 
 const Milestones = () => {
   const [dob, setDob] = useState('2000-01-01');
@@ -109,7 +109,7 @@ const Milestones = () => {
             </p>
         </section>
 
-        <AdBanner slotId="9876543210" />
+
       </div>
     </>
   );

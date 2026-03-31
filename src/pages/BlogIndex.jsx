@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { blogPosts } from '../lib/blog-content';
 import { Clock, ArrowRight } from 'lucide-react';
-import AdBanner from '../components/AdSense/AdBanner';
+
 
 const BlogIndex = () => {
     return (
@@ -56,7 +56,7 @@ const BlogIndex = () => {
                     ))}
                 </div>
 
-                <AdBanner slotId="8888888888" />
+
             </div>
         </>
     );

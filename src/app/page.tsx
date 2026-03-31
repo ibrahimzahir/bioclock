@@ -250,6 +250,24 @@ export default async function Home() {
           </div>
         )}
       </section>
+
+      {/* About MyStack - SEO / AdSense Content Buffer */}
+      <section className="container max-w-4xl mx-auto px-4 py-16 border-t mt-12">
+        <div className="prose prose-slate dark:prose-invert mx-auto">
+          <h2 className="text-3xl font-bold mb-6 text-center">About MyStack</h2>
+          <div className="space-y-4 text-muted-foreground leading-relaxed">
+            <p>
+              MyStack is a comprehensive platform designed by developers, for developers, to discover, share, and track the tools that power the modern web. In an ecosystem overflowing with frameworks, libraries, and utilities, finding the right tool for the job can be overwhelming. MyStack simplifies this process by allowing individuals and teams to curate personalized "stacks" of their favorite technologies.
+            </p>
+            <p>
+              Whether you are an experienced software engineer looking to optimize your local development environment or a beginner trying to understand the difference between React and Vue, our curated lists and community-driven recommendations provide clarity. We believe that sharing the tools we use not only helps others learn but also fosters a culture of transparency and continuous improvement in the software engineering community.
+            </p>
+            <p>
+              Beyond just tool discovery, MyStack serves as a hub for developer productivity. Our editorial content dives deep into best practices, from setting up an ergonomic desk to mastering the command line and building scalable CI/CD pipelines. We review the latest mechanical keyboard switches, compare IDE extensions, and provide actionable advice to help you write better code, faster, and with less physical strain. Join the MyStack community today to streamline your workflow and connect with developers worldwide.
+            </p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

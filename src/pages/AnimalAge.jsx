@@ -2,7 +2,7 @@ import { Helmet } from 'react-helmet-async';
 import { useState } from 'react';
 import { differenceInYears } from 'date-fns';
 import { Dog, Cat, Fish, Rabbit } from 'lucide-react'; // Hypothetical icons, will map available ones
-import AdBanner from '../components/AdSense/AdBanner';
+
 import AnimalScience from '../components/ViralFeatures/AnimalScience';
 
 const AnimalAge = () => {
@@ -53,7 +53,7 @@ const AnimalAge = () => {
 
          <AnimalScience />
 
-         <AdBanner slotId="1122334455" />
+
       </div>
     </>
   );

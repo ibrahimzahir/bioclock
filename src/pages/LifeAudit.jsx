@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet-async';
 import { useState } from 'react';
 import { PieChart, Clock, Briefcase, Coffee, Moon } from 'lucide-react';
-import AdBanner from '../components/AdSense/AdBanner';
+
 
 const LifeAudit = () => {
   const [age, setAge] = useState(25);
@@ -144,7 +144,7 @@ const LifeAudit = () => {
             </p>
         </section>
 
-        <AdBanner slotId="5555555555" />
+
       </div>
     </>
   );
